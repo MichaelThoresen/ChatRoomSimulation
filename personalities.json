@@ -1,0 +1,199 @@
+{
+  "ZeroCool": {
+    "style": "quiet",
+    "emotes": [
+      "..."
+    ],
+    "prefers_reply": true,
+    "prefixes": [
+      "guess what:"
+    ]
+  },
+  "CrashOverride": {
+    "style": "blunt",
+    "emotes": [
+      "\ud83d\ude08",
+      "~"
+    ],
+    "prefers_reply": false,
+    "prefixes": []
+  },
+  "CerealKiller": {
+    "style": "technical",
+    "emotes": [],
+    "prefers_reply": false,
+    "prefixes": [
+      "heads up:",
+      "FYI:"
+    ]
+  },
+  "AcidBurn": {
+    "style": "blunt",
+    "emotes": [],
+    "prefers_reply": false,
+    "prefixes": [
+      "whispers:",
+      "trace this:"
+    ]
+  },
+  "GhostFoxGoddess": {
+    "style": "quiet",
+    "emotes": [
+      "\ud83e\udd16",
+      "\ud83d\udd25"
+    ],
+    "prefers_reply": true,
+    "prefixes": [
+      "FYI:",
+      "btw,"
+    ]
+  },
+  "Tr1nity": {
+    "style": "cryptic",
+    "emotes": [
+      "~"
+    ],
+    "prefers_reply": true,
+    "prefixes": [
+      "yo,"
+    ]
+  },
+  "MrRobot": {
+    "style": "sarcastic",
+    "emotes": [
+      "~"
+    ],
+    "prefers_reply": false,
+    "prefixes": []
+  },
+  "Neo": {
+    "style": "witty",
+    "emotes": [
+      "!",
+      "~"
+    ],
+    "prefers_reply": true,
+    "prefixes": [
+      "whispers:",
+      "no cap:"
+    ]
+  },
+  "CypherPunk420": {
+    "style": "quiet",
+    "emotes": [
+      "\ud83d\ude08"
+    ],
+    "prefers_reply": false,
+    "prefixes": [
+      "guess what:"
+    ]
+  },
+  "AnonDrop": {
+    "style": "technical",
+    "emotes": [],
+    "prefers_reply": true,
+    "prefixes": []
+  },
+  "RootX": {
+    "style": "technical",
+    "emotes": [
+      ";;"
+    ],
+    "prefers_reply": false,
+    "prefixes": [
+      "btw,",
+      "yo,"
+    ]
+  },
+  "Hexadecimal": {
+    "style": "cryptic",
+    "emotes": [
+      "...",
+      "!"
+    ],
+    "prefers_reply": true,
+    "prefixes": [
+      "the code speaks:"
+    ]
+  },
+  "WarezElf": {
+    "style": "witty",
+    "emotes": [],
+    "prefers_reply": false,
+    "prefixes": [
+      "check it:"
+    ]
+  },
+  "DarkNetDruid": {
+    "style": "technical",
+    "emotes": [
+      ";;",
+      "\u26a1"
+    ],
+    "prefers_reply": false,
+    "prefixes": [
+      "yo,",
+      "confirmed:"
+    ]
+  },
+  "QuantumLeak": {
+    "style": "cryptic",
+    "emotes": [
+      "\u26a1",
+      ";;"
+    ],
+    "prefers_reply": true,
+    "prefixes": [
+      "whispers:",
+      "confirmed:"
+    ]
+  },
+  "TorTamer": {
+    "style": "quiet",
+    "emotes": [
+      "..."
+    ],
+    "prefers_reply": false,
+    "prefixes": [
+      "the code speaks:"
+    ]
+  },
+  "BotHerder": {
+    "style": "sarcastic",
+    "emotes": [],
+    "prefers_reply": true,
+    "prefixes": []
+  },
+  "XSSpectre": {
+    "style": "technical",
+    "emotes": [
+      ";;"
+    ],
+    "prefers_reply": false,
+    "prefixes": [
+      "btw,",
+      "heads up:"
+    ]
+  },
+  "Enc0deMonkey": {
+    "style": "sarcastic",
+    "emotes": [],
+    "prefers_reply": true,
+    "prefixes": [
+      "btw,",
+      "the code speaks:"
+    ]
+  },
+  "Y2Kbugz": {
+    "style": "cryptic",
+    "emotes": [
+      "\u26a1",
+      "..."
+    ],
+    "prefers_reply": false,
+    "prefixes": [
+      "whispers:",
+      "FYI:"
+    ]
+  }
+}

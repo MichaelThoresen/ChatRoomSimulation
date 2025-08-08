@@ -1,0 +1,1322 @@
+[
+  [
+    {
+      "user": "Neo",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_001"
+    },
+    {
+      "user": "WarezElf",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_001"
+    },
+    {
+      "user": "Shellshock",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_001"
+    },
+    {
+      "user": "TorchedEarth",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_001"
+    },
+    {
+      "user": "Neo",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_001"
+    },
+    {
+      "user": "WarezElf",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_001"
+    }
+  ],
+  [
+    {
+      "user": "TorchedEarth",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_002"
+    },
+    {
+      "user": "Y2Kbugz",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_002"
+    },
+    {
+      "user": "GhostFoxGoddess",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_002"
+    },
+    {
+      "user": "CryptoRonin",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_002"
+    },
+    {
+      "user": "TorchedEarth",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_002"
+    }
+  ],
+  [
+    {
+      "user": "CypherPunk420",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_003"
+    },
+    {
+      "user": "BotHerder",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_003"
+    },
+    {
+      "user": "ZeroCool",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_003"
+    },
+    {
+      "user": "Hexadecimal",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_003"
+    },
+    {
+      "user": "CypherPunk420",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_003"
+    },
+    {
+      "user": "BotHerder",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_003"
+    }
+  ],
+  [
+    {
+      "user": "TorchedEarth",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_004"
+    },
+    {
+      "user": "PortSn1ffer",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_004"
+    },
+    {
+      "user": "NullVoid",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_004"
+    },
+    {
+      "user": "Kn1ghtFall",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_004"
+    },
+    {
+      "user": "TorchedEarth",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_004"
+    },
+    {
+      "user": "PortSn1ffer",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_004"
+    }
+  ],
+  [
+    {
+      "user": "CryptoRonin",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_005"
+    },
+    {
+      "user": "AnonDrop",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_005"
+    },
+    {
+      "user": "PacketPhantom",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_005"
+    },
+    {
+      "user": "ZeroTrace",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_005"
+    },
+    {
+      "user": "CryptoRonin",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_005"
+    }
+  ],
+  [
+    {
+      "user": "RootX",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_006"
+    },
+    {
+      "user": "XSSpectre",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_006"
+    },
+    {
+      "user": "CypherPunk420",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_006"
+    },
+    {
+      "user": "Brut3Bishop",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_006"
+    }
+  ],
+  [
+    {
+      "user": "NullVoid",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_007"
+    },
+    {
+      "user": "AcidBurn",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_007"
+    },
+    {
+      "user": "Cl1phopper",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_007"
+    },
+    {
+      "user": "CerealKiller",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_007"
+    },
+    {
+      "user": "NullVoid",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_007"
+    },
+    {
+      "user": "AcidBurn",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_007"
+    }
+  ],
+  [
+    {
+      "user": "SpoofSage",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_008"
+    },
+    {
+      "user": "GhostFoxGoddess",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_008"
+    },
+    {
+      "user": "DarkCommit",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_008"
+    },
+    {
+      "user": "Brut3Bishop",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_008"
+    }
+  ],
+  [
+    {
+      "user": "Brut3Bishop",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_009"
+    },
+    {
+      "user": "MrRobot",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_009"
+    },
+    {
+      "user": "DarkCommit",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_009"
+    },
+    {
+      "user": "CypherPunk420",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_009"
+    },
+    {
+      "user": "Brut3Bishop",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_009"
+    }
+  ],
+  [
+    {
+      "user": "BitVandal",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_010"
+    },
+    {
+      "user": "SpoofSage",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_010"
+    },
+    {
+      "user": "QuantumLeak",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_010"
+    },
+    {
+      "user": "Enc0deMonkey",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_010"
+    },
+    {
+      "user": "BitVandal",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_010"
+    },
+    {
+      "user": "SpoofSage",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_010"
+    }
+  ],
+  [
+    {
+      "user": "N1ght0wl",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_011"
+    },
+    {
+      "user": "NullVoid",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_011"
+    },
+    {
+      "user": "CerealKiller",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_011"
+    },
+    {
+      "user": "BitVandal",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_011"
+    }
+  ],
+  [
+    {
+      "user": "Y2Kbugz",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_012"
+    },
+    {
+      "user": "HashHunter",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_012"
+    },
+    {
+      "user": "RedShift",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_012"
+    },
+    {
+      "user": "BitSlicer",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_012"
+    },
+    {
+      "user": "Y2Kbugz",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_012"
+    }
+  ],
+  [
+    {
+      "user": "BitSlicer",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_013"
+    },
+    {
+      "user": "Brut3Bishop",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_013"
+    },
+    {
+      "user": "CrashOverride",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_013"
+    },
+    {
+      "user": "GhostFoxGoddess",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_013"
+    },
+    {
+      "user": "BitSlicer",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_013"
+    }
+  ],
+  [
+    {
+      "user": "F1reStarter",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_014"
+    },
+    {
+      "user": "Y2Kbugz",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_014"
+    },
+    {
+      "user": "MrRobot",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_014"
+    },
+    {
+      "user": "PingFreak",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_014"
+    }
+  ],
+  [
+    {
+      "user": "Enc0deMonkey",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_015"
+    },
+    {
+      "user": "DarkNetDruid",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_015"
+    },
+    {
+      "user": "RootX",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_015"
+    },
+    {
+      "user": "GhostShell",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_015"
+    },
+    {
+      "user": "Enc0deMonkey",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_015"
+    },
+    {
+      "user": "DarkNetDruid",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_015"
+    }
+  ],
+  [
+    {
+      "user": "NullVoid",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_016"
+    },
+    {
+      "user": "F1reStarter",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_016"
+    },
+    {
+      "user": "Hexadecimal",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_016"
+    },
+    {
+      "user": "D0xMachine",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_016"
+    },
+    {
+      "user": "NullVoid",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_016"
+    }
+  ],
+  [
+    {
+      "user": "Kn1ghtFall",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_017"
+    },
+    {
+      "user": "DaemonSeed",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_017"
+    },
+    {
+      "user": "CerealKiller",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_017"
+    },
+    {
+      "user": "ZeroCool",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_017"
+    }
+  ],
+  [
+    {
+      "user": "Injectra",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_018"
+    },
+    {
+      "user": "GhostShell",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_018"
+    },
+    {
+      "user": "D0xMachine",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_018"
+    },
+    {
+      "user": "Brut3Bishop",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_018"
+    },
+    {
+      "user": "Injectra",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_018"
+    },
+    {
+      "user": "GhostShell",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_018"
+    }
+  ],
+  [
+    {
+      "user": "RootX",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_019"
+    },
+    {
+      "user": "L33tOracle",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_019"
+    },
+    {
+      "user": "RedShift",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_019"
+    },
+    {
+      "user": "PortSn1ffer",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_019"
+    }
+  ],
+  [
+    {
+      "user": "Kn1ghtFall",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_020"
+    },
+    {
+      "user": "AcidBurn",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_020"
+    },
+    {
+      "user": "Hexadecimal",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_020"
+    },
+    {
+      "user": "BotHerder",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_020"
+    }
+  ],
+  [
+    {
+      "user": "HashHunter",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_021"
+    },
+    {
+      "user": "DarkCommit",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_021"
+    },
+    {
+      "user": "ZeroTrace",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_021"
+    },
+    {
+      "user": "AcidBurn",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_021"
+    },
+    {
+      "user": "HashHunter",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_021"
+    }
+  ],
+  [
+    {
+      "user": "OverflowQueen",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_022"
+    },
+    {
+      "user": "L33tOracle",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_022"
+    },
+    {
+      "user": "SpoofSage",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_022"
+    },
+    {
+      "user": "RootX",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_022"
+    },
+    {
+      "user": "OverflowQueen",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_022"
+    }
+  ],
+  [
+    {
+      "user": "MrRobot",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_023"
+    },
+    {
+      "user": "AcidBurn",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_023"
+    },
+    {
+      "user": "BitSlicer",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_023"
+    },
+    {
+      "user": "BotHerder",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_023"
+    },
+    {
+      "user": "MrRobot",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_023"
+    },
+    {
+      "user": "AcidBurn",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_023"
+    }
+  ],
+  [
+    {
+      "user": "L33tOracle",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_024"
+    },
+    {
+      "user": "DarkNetDruid",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_024"
+    },
+    {
+      "user": "GhostShell",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_024"
+    },
+    {
+      "user": "GhostFoxGoddess",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_024"
+    }
+  ],
+  [
+    {
+      "user": "HashHunter",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_025"
+    },
+    {
+      "user": "PingFreak",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_025"
+    },
+    {
+      "user": "Tr1nity",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_025"
+    },
+    {
+      "user": "DaemonSeed",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_025"
+    }
+  ],
+  [
+    {
+      "user": "Tr1nity",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_026"
+    },
+    {
+      "user": "DarkCommit",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_026"
+    },
+    {
+      "user": "Hexadecimal",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_026"
+    },
+    {
+      "user": "MrRobot",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_026"
+    }
+  ],
+  [
+    {
+      "user": "RedShift",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_027"
+    },
+    {
+      "user": "ZeroTrace",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_027"
+    },
+    {
+      "user": "CerealKiller",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_027"
+    },
+    {
+      "user": "PingFreak",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_027"
+    },
+    {
+      "user": "RedShift",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_027"
+    }
+  ],
+  [
+    {
+      "user": "ZeroCool",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_028"
+    },
+    {
+      "user": "BitVandal",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_028"
+    },
+    {
+      "user": "Cl1phopper",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_028"
+    },
+    {
+      "user": "WarezElf",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_028"
+    }
+  ],
+  [
+    {
+      "user": "L33tOracle",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_029"
+    },
+    {
+      "user": "Mal0x",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_029"
+    },
+    {
+      "user": "PortSn1ffer",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_029"
+    },
+    {
+      "user": "KeyloggerKid",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_029"
+    },
+    {
+      "user": "L33tOracle",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_029"
+    },
+    {
+      "user": "Mal0x",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_029"
+    }
+  ],
+  [
+    {
+      "user": "Y2Kbugz",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_030"
+    },
+    {
+      "user": "XSSpectre",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_030"
+    },
+    {
+      "user": "GhostShell",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_030"
+    },
+    {
+      "user": "D0xMachine",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_030"
+    }
+  ],
+  [
+    {
+      "user": "ZeroTrace",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_031"
+    },
+    {
+      "user": "Mal0x",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_031"
+    },
+    {
+      "user": "VPNinja",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_031"
+    },
+    {
+      "user": "DarkCommit",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_031"
+    }
+  ],
+  [
+    {
+      "user": "D0xMachine",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_032"
+    },
+    {
+      "user": "OverflowQueen",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_032"
+    },
+    {
+      "user": "XSSpectre",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_032"
+    },
+    {
+      "user": "AnonDrop",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_032"
+    },
+    {
+      "user": "D0xMachine",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_032"
+    },
+    {
+      "user": "OverflowQueen",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_032"
+    }
+  ],
+  [
+    {
+      "user": "PingFreak",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_033"
+    },
+    {
+      "user": "VPNinja",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_033"
+    },
+    {
+      "user": "DeepScan",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_033"
+    },
+    {
+      "user": "XSSpectre",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_033"
+    }
+  ],
+  [
+    {
+      "user": "Mal0x",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_034"
+    },
+    {
+      "user": "BitSlicer",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_034"
+    },
+    {
+      "user": "CypherPunk420",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_034"
+    },
+    {
+      "user": "Tr1nity",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_034"
+    }
+  ],
+  [
+    {
+      "user": "Mal0x",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_035"
+    },
+    {
+      "user": "Brut3Bishop",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_035"
+    },
+    {
+      "user": "KeyloggerKid",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_035"
+    },
+    {
+      "user": "BotHerder",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_035"
+    }
+  ],
+  [
+    {
+      "user": "TorchedEarth",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_036"
+    },
+    {
+      "user": "CrashOverride",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_036"
+    },
+    {
+      "user": "ZeroCool",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_036"
+    },
+    {
+      "user": "Neo",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_036"
+    }
+  ],
+  [
+    {
+      "user": "TorchedEarth",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_037"
+    },
+    {
+      "user": "Enc0deMonkey",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_037"
+    },
+    {
+      "user": "GhostFoxGoddess",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_037"
+    },
+    {
+      "user": "Mal0x",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_037"
+    },
+    {
+      "user": "TorchedEarth",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_037"
+    }
+  ],
+  [
+    {
+      "user": "OverflowQueen",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_038"
+    },
+    {
+      "user": "N1ght0wl",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_038"
+    },
+    {
+      "user": "PacketPhantom",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_038"
+    },
+    {
+      "user": "CrashOverride",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_038"
+    },
+    {
+      "user": "OverflowQueen",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_038"
+    }
+  ],
+  [
+    {
+      "user": "AnonDrop",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_039"
+    },
+    {
+      "user": "CrashOverride",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_039"
+    },
+    {
+      "user": "Cl1phopper",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_039"
+    },
+    {
+      "user": "BitVandal",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_039"
+    }
+  ],
+  [
+    {
+      "user": "CypherPunk420",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_040"
+    },
+    {
+      "user": "Shellshock",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_040"
+    },
+    {
+      "user": "L33tOracle",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_040"
+    },
+    {
+      "user": "Tr1nity",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_040"
+    },
+    {
+      "user": "CypherPunk420",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_040"
+    },
+    {
+      "user": "Shellshock",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_040"
+    }
+  ],
+  [
+    {
+      "user": "TorTamer",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_041"
+    },
+    {
+      "user": "NullVoid",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_041"
+    },
+    {
+      "user": "PortSn1ffer",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_041"
+    },
+    {
+      "user": "KeyloggerKid",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_041"
+    },
+    {
+      "user": "TorTamer",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_041"
+    }
+  ],
+  [
+    {
+      "user": "TorTamer",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_042"
+    },
+    {
+      "user": "ZeroTrace",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_042"
+    },
+    {
+      "user": "L33tOracle",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_042"
+    },
+    {
+      "user": "Injectra",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_042"
+    },
+    {
+      "user": "TorTamer",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_042"
+    },
+    {
+      "user": "ZeroTrace",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_042"
+    }
+  ],
+  [
+    {
+      "user": "CrashOverride",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_043"
+    },
+    {
+      "user": "DaemonSeed",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_043"
+    },
+    {
+      "user": "Y2Kbugz",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_043"
+    },
+    {
+      "user": "L33tOracle",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_043"
+    },
+    {
+      "user": "CrashOverride",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_043"
+    }
+  ],
+  [
+    {
+      "user": "PingFreak",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_044"
+    },
+    {
+      "user": "ZeroTrace",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_044"
+    },
+    {
+      "user": "CerealKiller",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_044"
+    },
+    {
+      "user": "MrRobot",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_044"
+    }
+  ],
+  [
+    {
+      "user": "OverflowQueen",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_045"
+    },
+    {
+      "user": "Brut3Bishop",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_045"
+    },
+    {
+      "user": "Mal0x",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_045"
+    },
+    {
+      "user": "XSSpectre",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_045"
+    }
+  ],
+  [
+    {
+      "user": "CypherPunk420",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_046"
+    },
+    {
+      "user": "OverflowQueen",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_046"
+    },
+    {
+      "user": "MrRobot",
+      "message": "Recon complete. No eyes detected.",
+      "topic": "op_thread_046"
+    },
+    {
+      "user": "PacketPhantom",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_046"
+    },
+    {
+      "user": "CypherPunk420",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_046"
+    }
+  ],
+  [
+    {
+      "user": "CypherPunk420",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_047"
+    },
+    {
+      "user": "AnonDrop",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_047"
+    },
+    {
+      "user": "DeepScan",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_047"
+    },
+    {
+      "user": "ZeroCool",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_047"
+    },
+    {
+      "user": "CypherPunk420",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_047"
+    },
+    {
+      "user": "AnonDrop",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_047"
+    }
+  ],
+  [
+    {
+      "user": "PingFreak",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_048"
+    },
+    {
+      "user": "L33tOracle",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_048"
+    },
+    {
+      "user": "Enc0deMonkey",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_048"
+    },
+    {
+      "user": "DaemonSeed",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_048"
+    },
+    {
+      "user": "PingFreak",
+      "message": "Pulling all logs post-breach. Make it clean.",
+      "topic": "op_thread_048"
+    },
+    {
+      "user": "L33tOracle",
+      "message": "Sleeping process injected successfully.",
+      "topic": "op_thread_048"
+    }
+  ],
+  [
+    {
+      "user": "CerealKiller",
+      "message": "Drop point set. Exfil in progress.",
+      "topic": "op_thread_049"
+    },
+    {
+      "user": "KeyloggerKid",
+      "message": "Botnet node activated. Awaiting command.",
+      "topic": "op_thread_049"
+    },
+    {
+      "user": "CrashOverride",
+      "message": "Confirmed hash match. Upload verified.",
+      "topic": "op_thread_049"
+    },
+    {
+      "user": "SpoofSage",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_049"
+    },
+    {
+      "user": "CerealKiller",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_049"
+    }
+  ],
+  [
+    {
+      "user": "S0cketStorm",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_050"
+    },
+    {
+      "user": "XSSpectre",
+      "message": "Running privilege escalation script now.",
+      "topic": "op_thread_050"
+    },
+    {
+      "user": "HashHunter",
+      "message": "System time skewed by 5 minutes. Desync intentional?",
+      "topic": "op_thread_050"
+    },
+    {
+      "user": "N1ght0wl",
+      "message": "Payload staged at /var/tmp/shadowfox.",
+      "topic": "op_thread_050"
+    },
+    {
+      "user": "S0cketStorm",
+      "message": "Firewall rules look custom. Watch the egress.",
+      "topic": "op_thread_050"
+    }
+  ]
+]

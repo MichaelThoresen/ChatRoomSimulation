@@ -1,0 +1,202 @@
+
+import time
+import random
+import os
+import json
+from datetime import datetime
+
+# === Loaders ===
+
+def load_users(path="users.txt"):
+    with open(path, 'r') as f:
+        return [line.strip() for line in f if line.strip()]
+
+def load_messages(path="messages.json"):
+    with open(path, 'r') as f:
+        data = json.load(f)
+    return data['general'], data['replies']
+
+def load_threads(path="threaded_conversations.json"):
+    with open(path, 'r') as f:
+        return json.load(f)
+
+def load_personalities(path="personalities.json"):
+    with open(path, 'r') as f:
+        return json.load(f)
+
+def load_banter(path="banter_events.json"):
+    with open(path, 'r') as f:
+        return json.load(f)
+
+# === Utilities ===
+
+def get_log_filename(log_dir="logs"):
+    os.makedirs(log_dir, exist_ok=True)
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    return os.path.join(log_dir, f"chat_log_{timestamp}.json")
+
+def log_message(log_file, entry, first=False, last=False):
+    with open(log_file, "a") as f:
+        if first:
+            f.write("[\n")
+        json.dump(entry, f)
+        f.write(",\n" if not last else "\n]")
+
+def print_message(user, message, thread=False):
+    timestamp = time.strftime("[%H:%M:%S]")
+    prefix = "[THREAD] " if thread else ""
+    print(f"{timestamp} <{user}> {prefix}{message}")
+    return timestamp
+
+def print_system_message(message):
+    timestamp = time.strftime("[%H:%M:%S]")
+    YELLOW = "\033[93m"
+    RESET = "\033[0m"
+    print(f"\n{YELLOW}{timestamp} [SYSTEM] :: {message}{RESET}\n")
+    return timestamp
+
+def personalize_message(user, message, personalities):
+    profile = personalities.get(user, {})
+    prefix = random.choice(profile.get("prefixes", [])) + " " if profile.get("prefixes") else ""
+    emote = " " + random.choice(profile.get("emotes", [])) if profile.get("emotes") else ""
+    return f"{prefix}{message}{emote}"
+
+# === Main Chat Simulation ===
+
+def simulate_chat(users, general_msgs, reply_msgs, threads, personalities, banter, log_file):
+    os.system('cls' if os.name == 'nt' else 'clear')
+    print("[*] Connecting to darknet node @ 127.0.0.1:31337...\n[+] Connected.\n")
+
+    log_message(log_file, {}, first=True)
+
+    chat_log = []
+    connected_users = random.sample(users, 5)
+    message_counter = 0
+    thread_interval = 100
+    next_thread_at = random.randint(80, 120)
+    next_user_event = random.randint(15, 60)
+    next_banter_chance = random.randint(40, 100)
+
+    while True:
+        # Handle join/leave events
+        if message_counter >= next_user_event:
+            if len(connected_users) < len(users) and random.random() < 0.6:
+                new_user = random.choice([u for u in users if u not in connected_users])
+                connected_users.append(new_user)
+                print_system_message(f"{new_user} has joined the node. ({len(connected_users)} users connected)")
+                if random.random() < 0.5 and banter:
+                    banter_event = random.choice(banter)
+                    for entry in banter_event:
+                        timestamp = print_message(entry["user"], entry["message"])
+                        log_message(log_file, {
+                            "timestamp": timestamp,
+                            "user": entry["user"],
+                            "message": entry["message"],
+                            "type": "banter"
+                        })
+                        time.sleep(random.uniform(0.8, 1.5))
+            elif len(connected_users) > 3 and random.random() < 0.5:
+                leaving_user = random.choice(connected_users)
+                connected_users.remove(leaving_user)
+                print_system_message(f"{leaving_user} has disconnected. ({len(connected_users)} users connected)")
+            next_user_event = message_counter + random.randint(15, 60)
+
+        # Random banter
+        if message_counter == next_banter_chance and banter:
+            banter_event = random.choice(banter)
+            for entry in banter_event:
+                timestamp = print_message(entry["user"], entry["message"])
+                log_message(log_file, {
+                    "timestamp": timestamp,
+                    "user": entry["user"],
+                    "message": entry["message"],
+                    "type": "banter"
+                })
+                time.sleep(random.uniform(0.8, 1.5))
+            next_banter_chance = message_counter + random.randint(40, 100)
+
+        # Handle thread injection
+        if message_counter >= next_thread_at and threads:
+            thread = random.choice(threads)
+            print("\n[!] Coordinated thread detected...\n")
+            for entry in thread:
+                timestamp = print_message(entry["user"], entry["message"], thread=True)
+                log_entry = {
+                    "timestamp": timestamp,
+                    "user": entry["user"],
+                    "message": entry["message"],
+                    "type": "thread",
+                    "topic": entry["topic"]
+                }
+                log_message(log_file, log_entry)
+                chat_log.append({
+                    "user": entry["user"],
+                    "message": entry["message"],
+                    "type": "thread"
+                })
+                time.sleep(random.uniform(1.0, 2.0))
+            print("\n[!] Thread concluded.\n")
+            message_counter += 1
+            next_thread_at = message_counter + random.randint(80, 120)
+            continue
+
+        sender = random.choice(connected_users)
+        profile = personalities.get(sender, {})
+        eligible_targets = [msg for msg in chat_log if msg["type"] == "general" and msg["user"] != sender]
+        reply_bias = 0.5 if profile.get("prefers_reply") else 0.2
+        is_reply = random.random() < reply_bias and eligible_targets
+
+        if is_reply:
+            target = random.choice(eligible_targets)
+            target_user = target["user"]
+            message = random.choice(reply_msgs).format(user=target_user)
+            msg_type = "reply"
+        else:
+            message = random.choice(general_msgs)
+            msg_type = "general"
+
+        personalized = personalize_message(sender, message, personalities)
+        timestamp = print_message(sender, personalized, thread=False)
+
+        log_entry = {
+            "timestamp": timestamp,
+            "user": sender,
+            "message": personalized,
+            "type": msg_type
+        }
+        if msg_type == "reply":
+            log_entry["reply_to"] = target_user
+
+        log_message(log_file, log_entry)
+        chat_log.append({
+            "user": sender,
+            "message": message,
+            "type": msg_type
+        })
+
+        message_counter += 1
+        typing_speed = 0.05 + random.uniform(0.01, 0.1)
+        base_delay = min(6, len(personalized) * typing_speed)
+        time.sleep(random.uniform(base_delay * 0.5, base_delay * 1.2))
+
+# === Entry Point ===
+
+if __name__ == "__main__":
+    try:
+        users = load_users()
+        general, replies = load_messages()
+        threads = load_threads()
+        personalities = load_personalities()
+        banter = load_banter()
+        log_filename = get_log_filename()
+
+        simulate_chat(users, general, replies, threads, personalities, banter, log_file=log_filename)
+
+    except KeyboardInterrupt:
+        print("\n[!] Session terminated by user.")
+        with open(log_filename, "rb+") as f:
+            f.seek(-2, os.SEEK_END)
+            f.truncate()
+            f.write(b"\n]")
+    except Exception as e:
+        print(f"[ERROR] {e}")
